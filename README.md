@@ -12,7 +12,7 @@ The best real-world Claude Sonnet 5.5 outputs people posted, picked by [EvalCase
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/word-prediction-city-in-model-brain"><img src="assets/thumbs/word-prediction-city-in-model-brain.jpg" width="200" alt="Word-prediction city filmed inside a tiny model"></a><br><a href="cases/word-prediction-city-in-model-brain.md">Word-prediction city filmed inside a tiny model</a> · 👍 71</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/word-prediction-city-in-model-brain"><img src="assets/thumbs/word-prediction-city-in-model-brain.jpg" width="200" alt="Word-prediction city filmed inside a tiny model"></a><br><a href="cases/word-prediction-city-in-model-brain.md">Word-prediction city filmed inside a tiny model</a> · 👍 70</td>
 </tr>
 </table>
 
