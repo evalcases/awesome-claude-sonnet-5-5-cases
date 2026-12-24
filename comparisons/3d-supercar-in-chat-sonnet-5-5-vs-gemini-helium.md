@@ -9,7 +9,7 @@ Side-by-side comparison of Claude Sonnet 5.5 and Gemini Helium generating and di
 | Models | [Claude Sonnet 5.5](../README.md) vs [Gemini Helium](https://www.evalcases.com/models/gemini-helium) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@vikasjkn](https://x.com/vikasjkn) |
-| Original post | 290k views · 2.3k likes · 71 reposts · 700 bookmarks · 68 replies (as of 2026-12-23) |
+| Original post | 292k views · 2.4k likes · 74 reposts · 703 bookmarks · 69 replies (as of 2026-12-24) |
 
 ## Prompt
 
