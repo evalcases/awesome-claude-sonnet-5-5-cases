@@ -23,7 +23,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 </tr>
 </table>
 
-## Comparisons (4)
+## Comparisons (5)
 
 Claude Sonnet 5.5 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -33,6 +33,9 @@ Claude Sonnet 5.5 side by side with other models. Each comparison also appears i
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/claude-family-voxel-city-four-way"><img src="assets/thumbs/claude-family-voxel-city-four-way.jpg" width="200" alt="Haiku 5.5 / Sonnet 5.5 / Opus 5.5 / Fable 5.2：同一体素城市提示词"></a><br><a href="comparisons/claude-family-voxel-city-four-way.md">Haiku 5.5 / Sonnet 5.5 / Opus 5.5 / Fable 5.2：同一体素城市提示词</a> · 👍 105</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aiscreening-sonnet-5-6-vs-helium-hydrogen-sonnet-5-5-cyclist"><img src="assets/thumbs/aiscreening-sonnet-5-6-vs-helium-hydrogen-sonnet-5-5-cyclist.jpg" width="200" alt="Claude Sonnet 5.6 vs. Gemini 4 Helium vs. Hydrogen vs. Sonnet 5.5: Cyclist Comparison"></a><br><a href="comparisons/aiscreening-sonnet-5-6-vs-helium-hydrogen-sonnet-5-5-cyclist.md">Claude Sonnet 5.6 vs. Gemini 4 Helium vs. Hydrogen vs. Sonnet 5.5: Cyclist Comparison</a> · 👍 112</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/3d-ship-sonnet-vs-hydrogen"><img src="assets/thumbs/3d-ship-sonnet-vs-hydrogen.jpg" width="200" alt="3D Ship: Sonnet 5.5 vs Hydrogen"></a><br><a href="comparisons/3d-ship-sonnet-vs-hydrogen.md">3D Ship: Sonnet 5.5 vs Hydrogen</a> · 👍 120</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/fantasy-academy-3d-world-astra-fable-sonnet-comparison"><img src="assets/thumbs/fantasy-academy-3d-world-astra-fable-sonnet-comparison.jpg" width="200" alt="Fantasy Academy 3D World by GPT-6.3 Astra, Fable 5.2 and Sonnet 5.5"></a><br><a href="comparisons/fantasy-academy-3d-world-astra-fable-sonnet-comparison.md">Fantasy Academy 3D World by GPT-6.3 Astra, Fable 5.2 and Sonnet 5.5</a> · 👍 2</td>
 </tr>
 </table>
 
